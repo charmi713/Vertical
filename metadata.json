@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nexus Vertical AI Studios",
+  "description": "A suite of specialized AI-driven studios for Healthcare, Finance, Retail, and Education, powered by Gemini 3 Pro reasoning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
